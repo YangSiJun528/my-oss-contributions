@@ -1,6 +1,8 @@
 # Open Source Contributions
 
-<sub>`2026-11` | ` PR  ` | ` Open  ` | [`   spring-io/initializr    `](https://github.com/spring-io/initializr) | [Let KotlinJpaGradleBuildCustomizer determine the quote style](https://github.com/spring-io/initializr/pull/1887)</sub>  
+<sub>`2026-12` | ` PR  ` | `Merged ` | [`       apache/magpie       `](https://github.com/apache/magpie) | [test(skill-evals): align welcome-guide eval with its show command](https://github.com/apache/magpie/pull/2596)</sub>  
+<sub>`2026-12` | ` PR  ` | `Merged ` | [`       apache/magpie       `](https://github.com/apache/magpie) | [test(skill-evals): align list-skills fixtures with magpie-python](https://github.com/apache/magpie/pull/2595)</sub>  
+<sub>`2026-11` | ` PR  ` | `Closed ` | [`   spring-io/initializr    `](https://github.com/spring-io/initializr) | [Let KotlinJpaGradleBuildCustomizer determine the quote style](https://github.com/spring-io/initializr/pull/1887)</sub>  
 <sub>`2026-11` | `Issue` | `Closed ` | [`   spring-io/initializr    `](https://github.com/spring-io/initializr) | [Skip explicit JPA all-open config for projects using Kotlin 2.3.20+](https://github.com/spring-io/initializr/issues/1886)</sub>  
 <sub>`2026-11` | ` PR  ` | `Merged ` | [`missing-semester-kr.github…`](https://github.com/missing-semester-kr/missing-semester-kr.github.io "missing-semester-kr/missing-semester-kr.github.io") | [2019년 강의 한국어 번역 초안 추가](https://github.com/missing-semester-kr/missing-semester-kr.github.io/pull/45)</sub>  
 <sub>`2026-10` | ` PR  ` | `Merged ` | [`missing-semester-kr.github…`](https://github.com/missing-semester-kr/missing-semester-kr.github.io "missing-semester-kr/missing-semester-kr.github.io") | [2020년 강의 원문 변경 반영](https://github.com/missing-semester-kr/missing-semester-kr.github.io/pull/43)</sub>  
