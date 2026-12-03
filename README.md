@@ -1,5 +1,6 @@
 # Open Source Contributions
 
+<sub>`2026-12` | ` PR  ` | ` Open  ` | [`       apache/magpie       `](https://github.com/apache/magpie) | [docs(setup): correct Codex agent-guard availability](https://github.com/apache/magpie/pull/2640)</sub>  
 <sub>`2026-12` | ` PR  ` | `Merged ` | [`       apache/magpie       `](https://github.com/apache/magpie) | [test(skill-evals): align welcome-guide eval with its show command](https://github.com/apache/magpie/pull/2596)</sub>  
 <sub>`2026-12` | ` PR  ` | `Merged ` | [`       apache/magpie       `](https://github.com/apache/magpie) | [test(skill-evals): align list-skills fixtures with magpie-python](https://github.com/apache/magpie/pull/2595)</sub>  
 <sub>`2026-11` | ` PR  ` | `Closed ` | [`   spring-io/initializr    `](https://github.com/spring-io/initializr) | [Let KotlinJpaGradleBuildCustomizer determine the quote style](https://github.com/spring-io/initializr/pull/1887)</sub>  
