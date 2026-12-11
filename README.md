@@ -1,8 +1,9 @@
 # Open Source Contributions
 
-<sub>`2026-12` | ` PR  ` | ` Open  ` | [`       apache/magpie       `](https://github.com/apache/magpie) | [test(skill-evals): clarify contributor eval inputs and outputs](https://github.com/apache/magpie/pull/2801)</sub>  
-<sub>`2026-12` | ` PR  ` | ` Open  ` | [`       apache/magpie       `](https://github.com/apache/magpie) | [docs(adapters): add implementation selection guidance](https://github.com/apache/magpie/pull/2705)</sub>  
-<sub>`2026-12` | `Issue` | ` Open  ` | [`       apache/magpie       `](https://github.com/apache/magpie) | [feat(tools/gitlab): use glab for GitLab operations](https://github.com/apache/magpie/issues/2681)</sub>  
+<sub>`2026-12` | ` PR  ` | ` Open  ` | [`       apache/magpie       `](https://github.com/apache/magpie) | [feat(mail-archive): add GitHub Discussions adapter and vetted reads](https://github.com/apache/magpie/pull/2822)</sub>  
+<sub>`2026-12` | ` PR  ` | `Merged ` | [`       apache/magpie       `](https://github.com/apache/magpie) | [test(skill-evals): clarify contributor eval inputs and outputs](https://github.com/apache/magpie/pull/2801)</sub>  
+<sub>`2026-12` | ` PR  ` | `Merged ` | [`       apache/magpie       `](https://github.com/apache/magpie) | [docs(adapters): add implementation selection guidance](https://github.com/apache/magpie/pull/2705)</sub>  
+<sub>`2026-12` | `Issue` | `Closed ` | [`       apache/magpie       `](https://github.com/apache/magpie) | [feat(tools/gitlab): use glab for GitLab operations](https://github.com/apache/magpie/issues/2681)</sub>  
 <sub>`2026-12` | ` PR  ` | `Merged ` | [`       apache/magpie       `](https://github.com/apache/magpie) | [docs: resolve prek hook paths through Git](https://github.com/apache/magpie/pull/2643)</sub>  
 <sub>`2026-12` | ` PR  ` | `Merged ` | [`       apache/magpie       `](https://github.com/apache/magpie) | [docs(setup): correct Codex agent-guard availability](https://github.com/apache/magpie/pull/2640)</sub>  
 <sub>`2026-12` | ` PR  ` | `Merged ` | [`       apache/magpie       `](https://github.com/apache/magpie) | [test(skill-evals): align welcome-guide eval with its show command](https://github.com/apache/magpie/pull/2596)</sub>  
