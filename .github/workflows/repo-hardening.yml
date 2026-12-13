@@ -1,0 +1,58 @@
+name: Magpie T22 preview
+
+on:
+  push:
+    branches: [test/magpie-t22-actions]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  audit:
+    name: Audit ${{ matrix.target }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        target: [repository, template-only]
+    steps:
+      - name: Check out the preview branch
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Get the pinned T10 CLI and lockfile
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          repository: apache/magpie
+          ref: d74edd898182a406586a5275a57629fd8bbfe44b
+          path: magpie-source
+          persist-credentials: false
+
+      - name: Prepare the unpublished action outside the tree being audited
+        shell: bash
+        run: |
+          set -euo pipefail
+          mv magpie-source "$RUNNER_TEMP/magpie"
+          mv .github/t22 "$RUNNER_TEMP/t22"
+          cp "$RUNNER_TEMP/t22/action.yml.in" "$RUNNER_TEMP/magpie/tools/repo-hardening/action.yml"
+          ln -s "$RUNNER_TEMP/magpie" magpie-source
+          # Only the scanner reads this copy. The runner executes the local action below.
+          sed "s/<MAGPIE_COMMIT_SHA>/$(git -C magpie-source rev-parse HEAD)/" \
+            "$RUNNER_TEMP/t22/workflow.yml.in" > .github/workflows/repo-hardening.yml
+
+      - name: Isolate the template and its fixture policy
+        if: matrix.target == 'template-only'
+        shell: bash
+        run: |
+          mv .github/workflows/update-contributions.yml "$RUNNER_TEMP/"
+          mkdir .apache-magpie-overrides
+          cp "$RUNNER_TEMP/t22/control.md" .apache-magpie-overrides/repo-health-config.md
+
+      - name: Run the T22 composite action
+        uses: ./magpie-source/tools/repo-hardening
