@@ -1,7 +1,8 @@
 # Open Source Contributions
 
-<sub>`2026-12` | ` PR  ` | ` Open  ` | [`       apache/magpie       `](https://github.com/apache/magpie) | [docs(repo-health): add a reference page for each hardening measure](https://github.com/apache/magpie/pull/2944)</sub>  
-<sub>`2026-12` | ` PR  ` | ` Open  ` | [`       apache/magpie       `](https://github.com/apache/magpie) | [feat(repo-health): map zizmor findings to hardening measures](https://github.com/apache/magpie/pull/2939)</sub>  
+<sub>`2026-12` | ` PR  ` | ` Open  ` | [`       apache/magpie       `](https://github.com/apache/magpie) | [feat(repo-health): add a weekly repository hardening workflow template](https://github.com/apache/magpie/pull/2968)</sub>  
+<sub>`2026-12` | ` PR  ` | `Merged ` | [`       apache/magpie       `](https://github.com/apache/magpie) | [docs(repo-health): add a reference page for each hardening measure](https://github.com/apache/magpie/pull/2944)</sub>  
+<sub>`2026-12` | ` PR  ` | `Merged ` | [`       apache/magpie       `](https://github.com/apache/magpie) | [feat(repo-health): map zizmor findings to hardening measures](https://github.com/apache/magpie/pull/2939)</sub>  
 <sub>`2026-12` | ` PR  ` | `Merged ` | [`       apache/magpie       `](https://github.com/apache/magpie) | [fix(pr-management): use existing vetted operations for PR triage writes](https://github.com/apache/magpie/pull/2924)</sub>  
 <sub>`2026-12` | ` PR  ` | `Merged ` | [`       apache/magpie       `](https://github.com/apache/magpie) | [test(skill-evals): add the missing window unit](https://github.com/apache/magpie/pull/2849)</sub>  
 <sub>`2026-12` | ` PR  ` | `Merged ` | [`       apache/magpie       `](https://github.com/apache/magpie) | [feat(mail-archive): add GitHub Discussions adapter and vetted reads](https://github.com/apache/magpie/pull/2822)</sub>  
