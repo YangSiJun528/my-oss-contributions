@@ -1,5 +1,7 @@
 # Open Source Contributions
 
+<sub>`2026-12` | ` PR  ` | ` Open  ` | [`       apache/magpie       `](https://github.com/apache/magpie) | [feat(setup): add a skill to identify the active harness](https://github.com/apache/magpie/pull/3043)</sub>  
+<sub>`2026-12` | ` PR  ` | `Merged ` | [`       apache/magpie       `](https://github.com/apache/magpie) | [fix(ci): run check-doc-sync without a path filter](https://github.com/apache/magpie/pull/3042)</sub>  
 <sub>`2026-12` | ` PR  ` | `Merged ` | [`       apache/magpie       `](https://github.com/apache/magpie) | [ci(prek): fail on a missing or stale uv.lock](https://github.com/apache/magpie/pull/2981)</sub>  
 <sub>`2026-12` | ` PR  ` | `Merged ` | [`       apache/magpie       `](https://github.com/apache/magpie) | [feat(repo-health): add a weekly repository hardening workflow template](https://github.com/apache/magpie/pull/2968)</sub>  
 <sub>`2026-12` | ` PR  ` | `Merged ` | [`       apache/magpie       `](https://github.com/apache/magpie) | [docs(repo-health): add a reference page for each hardening measure](https://github.com/apache/magpie/pull/2944)</sub>  
