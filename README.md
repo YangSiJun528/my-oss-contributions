@@ -1,7 +1,7 @@
 # Open Source Contributions
 
 <sub>`2026-12` | ` PR  ` | ` Open  ` | [`       apache/magpie       `](https://github.com/apache/magpie) | [fix(mentoring): recognize first-time authors when GitHub returns NONE](https://github.com/apache/magpie/pull/3177)</sub>  
-<sub>`2026-12` | ` PR  ` | ` Open  ` | [`       apache/magpie       `](https://github.com/apache/magpie) | [fix(issue): use vetted operations for GitHub issue comments and closures](https://github.com/apache/magpie/pull/3120)</sub>  
+<sub>`2026-12` | ` PR  ` | `Merged ` | [`       apache/magpie       `](https://github.com/apache/magpie) | [fix(issue): use vetted operations for GitHub issue comments and closures](https://github.com/apache/magpie/pull/3120)</sub>  
 <sub>`2026-12` | `Issue` | ` Open  ` | [`       apache/magpie       `](https://github.com/apache/magpie) | [Offer the weekly hardening workflow in `setup adopt`](https://github.com/apache/magpie/issues/3080)</sub>  
 <sub>`2026-12` | ` PR  ` | ` Open  ` | [`       apache/magpie       `](https://github.com/apache/magpie) | [feat(setup): add a skill to identify the active harness](https://github.com/apache/magpie/pull/3043)</sub>  
 <sub>`2026-12` | ` PR  ` | `Merged ` | [`       apache/magpie       `](https://github.com/apache/magpie) | [fix(ci): run check-doc-sync without a path filter](https://github.com/apache/magpie/pull/3042)</sub>  
