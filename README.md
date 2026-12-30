@@ -1,5 +1,6 @@
 # Open Source Contributions
 
+<sub>`2026-12` | ` PR  ` | ` Open  ` | [`       apache/magpie       `](https://github.com/apache/magpie) | [fix(skills): decouple shared skills from Claude Code paths](https://github.com/apache/magpie/pull/3721)</sub>  
 <sub>`2026-12` | ` PR  ` | ` Open  ` | [`       apache/magpie       `](https://github.com/apache/magpie) | [refactor(skills): use magpie-vcs for history and working-tree checks](https://github.com/apache/magpie/pull/3682)</sub>  
 <sub>`2026-12` | ` PR  ` | ` Open  ` | [`       apache/magpie       `](https://github.com/apache/magpie) | [fix(mail-archive): decode gh output as UTF-8 for GitHub Discussions](https://github.com/apache/magpie/pull/3676)</sub>  
 <sub>`2026-12` | `Issue` | ` Open  ` | [`       apache/magpie       `](https://github.com/apache/magpie) | [Unify harness detection across Magpie tools](https://github.com/apache/magpie/issues/3352)</sub>  
